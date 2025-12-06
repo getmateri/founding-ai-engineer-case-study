@@ -1,0 +1,23 @@
+{
+  "rule_id": "S6-ECON-005",
+  "name": "Maximum 20% discount on bridge financings",
+  "description": "When leading a bridge financing into an existing portfolio company, the discount on the next round must not exceed 20%.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "financing_type",
+      "operator": "eq",
+      "value": "bridge"
+    },
+    {
+      "field": "portfolio_company",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.3 Bridge Financings",
+  "source_text": "Maximum 20% discount on next round",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

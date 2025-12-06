@@ -1,0 +1,18 @@
+{
+  "rule_id": "S6-ECON-011",
+  "name": "Confirm Conversion into Current Round or Shadow Series as Conditional Requirement",
+  "description": "When prior convertible instruments exist, it is required to confirm whether the conversion is into the current round or a shadow series before finalizing terms.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "prior_convertible_instruments",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.1 Convertible Notes / SAFEs",
+  "source_text": "Confirm whether conversion is into the current round or a shadow series",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

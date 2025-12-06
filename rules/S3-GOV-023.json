@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-023",
+  "name": "Common holder vote must exclude preferred-as-converted shares",
+  "description": "The common holder vote for drag-along rights must explicitly exclude shares held by preferred holders voting as-converted.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "3.4 Drag-Along Rights",
+  "source_text": "The common holder vote should explicitly exclude shares held by preferred holders voting as-converted. This carve-out is important and should be included in all term sheets.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

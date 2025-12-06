@@ -1,0 +1,12 @@
+{
+  "rule_id": "S8-TRAN-004",
+  "name": "Exception request procedure for IC approval",
+  "description": "To request an exception requiring IC approval, the deal team must email ic@vcpartners.com with a deal summary and rationale, and allow 48 hours for response.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "To request an exception:\n- Email ic@vcpartners.com with deal summary\n- Include rationale for exception\n- Allow 48 hours for response",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

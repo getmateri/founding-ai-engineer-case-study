@@ -1,0 +1,38 @@
+{
+  "rule_id": "S5-TRAN-002",
+  "name": "Reduced Exclusivity Period for Simple Deals",
+  "description": "For very simple deals with investment amount less than $1 million and no significant diligence, a reduced exclusivity period of 30 days is acceptable instead of the standard 45 days, but requires Investment Committee (IC) approval.",
+  "category": "transaction",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "deal_complexity",
+      "operator": "eq",
+      "value": "simple"
+    },
+    {
+      "field": "investment_amount",
+      "operator": "lt",
+      "value": 1000000
+    },
+    {
+      "field": "significant_diligence",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "field": "exclusivity_period_days",
+      "operator": "eq",
+      "value": 30
+    },
+    {
+      "field": "ic_approval",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "5.1 No-Shop / Exclusivity",
+  "source_text": "\"30-day exclusivity may be acceptable for very simple deals (< $1M) with no significant diligence and requires IC approval.\"",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

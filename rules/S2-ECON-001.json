@@ -1,0 +1,26 @@
+{
+  "rule_id": "S2-ECON-001",
+  "name": "Valuation Range by Round",
+  "description": "Valuation must fall within the specified pre-money ranges for each round: Pre-Seed $2M-$6M (exceptional teams only), Seed $6M-$15M, Series A $15M-$40M (requires revenue traction). Valuations outside these ranges require Investment Committee (IC) approval before term sheet issuance, reflecting an escalation requirement.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "round",
+      "operator": "eq",
+      "value": "Pre-Seed"
+    },
+    {
+      "field": "pre_money_valuation",
+      "operator": "between",
+      "value": [
+        "2000000",
+        "6000000"
+      ]
+    }
+  ],
+  "source_section": "2.1 Valuation Guidelines",
+  "source_text": "| Pre-Seed | $2M - $6M | Exceptional teams only |",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S8-ECON-001"
+}

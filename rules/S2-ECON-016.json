@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-016",
+  "name": "Liquidation Preference Multiple Cap",
+  "description": "Liquidation preference multiples above 1x will not be accepted. If prior investors have negotiated >1x preferences, this must be flagged to the Investment Committee.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "liquidation_preference_multiple",
+      "operator": "lte",
+      "value": "1"
+    }
+  ],
+  "source_section": "2.4 Liquidation Preference",
+  "source_text": "We will not accept liquidation multiples above 1x. If the deal model or prior investors have negotiated >1x preferences, this must be flagged to the IC.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

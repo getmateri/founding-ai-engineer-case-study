@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-011",
+  "name": "Immediate notification of material events",
+  "description": "Investors must receive immediate notification of material events affecting the company.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.2 Information Rights",
+  "source_text": "All investments must include: Immediate notification of material events",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

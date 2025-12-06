@@ -1,0 +1,18 @@
+{
+  "rule_id": "S3-GOV-010",
+  "name": "Annual audited financials if revenue exceeds $1M",
+  "description": "If the company's revenue exceeds $1 million, annual audited financial statements must be provided.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "company_revenue",
+      "operator": "gt",
+      "value": 1000000
+    }
+  ],
+  "source_section": "3.2 Information Rights",
+  "source_text": "All investments must include: Annual audited financials (if revenue > $1M)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

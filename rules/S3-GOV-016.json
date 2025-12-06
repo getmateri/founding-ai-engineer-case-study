@@ -1,0 +1,18 @@
+{
+  "rule_id": "S3-GOV-016",
+  "name": "Investor consent required for related party transactions over $50,000",
+  "description": "Related party transactions exceeding $50,000 require investor consent.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "related_party_transaction_amount",
+      "operator": "gt",
+      "value": 50000
+    }
+  ],
+  "source_section": "3.3 Protective Provisions (Reserved Matters)",
+  "source_text": "The following actions require investor consent: Related party transactions > $50,000",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S5-TRAN-001",
+  "name": "No-Shop Exclusivity Period",
+  "description": "The company must agree to an exclusivity period from term sheet signing during which it may not solicit or encourage competing offers, provide confidential information to potential acquirers, or engage in discussions regarding alternative financings. The standard exclusivity period is 45 days, which is a firm requirement. For very simple deals under $1M with no significant diligence, a 30-day exclusivity period is allowed as an exception but requires Investment Committee (IC) approval.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "exclusivity_period_days",
+      "operator": "eq",
+      "value": 45
+    }
+  ],
+  "source_section": "5.1 No-Shop / Exclusivity",
+  "source_text": "Standard policy: 45-day exclusivity period from term sheet signing. During this period, the company may not:\n- Solicit or encourage competing offers;\n- Provide confidential information to potential acquirers;\n- Engage in discussions regarding alternative financings.\n\nException: For very simple deals under $1M with no significant diligence, a 30-day exclusivity period is allowed but requires IC approval.",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S8-TRAN-001"
+}

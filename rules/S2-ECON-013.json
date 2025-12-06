@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-013",
+  "name": "Option Pool Exceptions Require IC Approval",
+  "description": "Any exceptions to the option pool requirements require Investment Committee approval and documented rationale.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "option_pool_exception",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "2.3 Option Pool Requirements",
+  "source_text": "Exceptions require IC approval and documented rationale.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

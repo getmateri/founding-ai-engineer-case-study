@@ -1,0 +1,23 @@
+{
+  "rule_id": "S6-GOV-005",
+  "name": "US Holding Company Must Be Established Prior to Close",
+  "description": "The US holding company (Delaware C-corp) must be established prior to closing the investment transaction for companies incorporated outside Delaware.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "company_incorporation_state",
+      "operator": "neq",
+      "value": "Delaware"
+    },
+    {
+      "field": "us_holding_company_established",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.2 International Structures",
+  "source_text": "Require US holding company (Delaware C-corp) prior to close",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-TRAN-003",
+  "name": "Non-standard jurisdiction or structure requires IC approval",
+  "description": "Use of a non-standard jurisdiction or corporate structure requires Investment Committee (IC) approval before term sheet issuance.",
+  "category": "transaction",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "jurisdiction_or_structure",
+      "operator": "neq",
+      "value": "standard"
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Non-standard jurisdiction or structure",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

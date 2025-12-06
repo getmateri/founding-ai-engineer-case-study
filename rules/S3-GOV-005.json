@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-005",
+  "name": "Board representative attendance and rights for quorum",
+  "description": "The investor's board representative must have full voting rights, attendance required for quorum, and consent rights on reserved matters as per policy.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.1 Board Composition",
+  "source_text": "Our board representative must have: - Full voting rights - Attendance required for quorum - Consent rights on reserved matters (see Section 3.3)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

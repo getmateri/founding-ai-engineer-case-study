@@ -1,0 +1,26 @@
+{
+  "rule_id": "S2-ECON-003",
+  "name": "Valuation Range by Round",
+  "description": "Valuation must fall within the specified pre-money ranges for each round: Pre-Seed $2M-$6M (exceptional teams only), Seed $6M-$15M, Series A $15M-$40M (requires revenue traction).",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "round",
+      "operator": "eq",
+      "value": "Series A"
+    },
+    {
+      "field": "pre_money_valuation",
+      "operator": "between",
+      "value": [
+        "15000000",
+        "40000000"
+      ]
+    }
+  ],
+  "source_section": "2.1 Valuation Guidelines",
+  "source_text": "| Series A | $15M - $40M | Requires revenue traction |",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

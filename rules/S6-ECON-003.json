@@ -1,0 +1,18 @@
+{
+  "rule_id": "S6-ECON-003",
+  "name": "Confirm conversion into current round or shadow series",
+  "description": "Confirm whether conversion of prior convertible instruments is into the current round or a shadow series.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "prior_convertible_instruments",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.1 Convertible Notes / SAFEs",
+  "source_text": "Confirm whether conversion is into the current round or a shadow series",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

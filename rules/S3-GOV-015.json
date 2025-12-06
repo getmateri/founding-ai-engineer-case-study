@@ -1,0 +1,23 @@
+{
+  "rule_id": "S3-GOV-015",
+  "name": "Investor consent required for incurrence of debt over $100,000 outside ordinary course",
+  "description": "Incurrence of debt greater than $100,000 outside the ordinary course of business requires investor consent.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "debt_amount",
+      "operator": "gt",
+      "value": 100000
+    },
+    {
+      "field": "debt_outside_ordinary_course",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "3.3 Protective Provisions (Reserved Matters)",
+  "source_text": "The following actions require investor consent: Incurrence of debt > $100,000 outside ordinary course",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

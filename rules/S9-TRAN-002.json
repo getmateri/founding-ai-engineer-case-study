@@ -1,0 +1,28 @@
+{
+  "rule_id": "S9-TRAN-002",
+  "name": "Maintain Version History Table",
+  "description": "The document must include a version history table that records at minimum the Version number, Date of revision, Author of the changes, and a Description of the changes made.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "version_history_table_present",
+      "operator": "eq",
+      "value": true
+    },
+    {
+      "field": "version_history_columns",
+      "operator": "in",
+      "value": [
+        "Version",
+        "Date",
+        "Author",
+        "Changes"
+      ]
+    }
+  ],
+  "source_section": "9. Document Version History",
+  "source_text": "| Version | Date | Author | Changes |",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S3-GOV-002",
+  "name": "Board composition for seed investments with 5 seats",
+  "description": "For seed investments with a 5-seat board, the investor must have 2 board seats, founders/common must have 2 seats, and there must be 1 independent director selected mutually.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "board_size",
+      "operator": "eq",
+      "value": 5
+    }
+  ],
+  "source_section": "3.1 Board Composition",
+  "source_text": "Standard policy for seed investments: Board Size 5 seats: Investor Seats 2, Founder/Common Seats 2, Independent 1 (mutual)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

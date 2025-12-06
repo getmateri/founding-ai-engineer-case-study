@@ -1,0 +1,18 @@
+{
+  "rule_id": "S4-FOUN-013",
+  "name": "Bad Leaver Treatment - Unvested Shares",
+  "description": "Unvested shares held by a bad leaver must be forfeited.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "leaver_type",
+      "operator": "eq",
+      "value": "bad"
+    }
+  ],
+  "source_section": "4.3 Good Leaver / Bad Leaver",
+  "source_text": "Bad leaver treatment: Unvested shares forfeited",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

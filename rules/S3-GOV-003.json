@@ -1,0 +1,18 @@
+{
+  "rule_id": "S3-GOV-003",
+  "name": "Board seats requirement for investments over $3M",
+  "description": "For investments over $3 million, the investor requires either 2 board seats or 1 board seat plus 1 observer with full information rights.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "investment_amount",
+      "operator": "gt",
+      "value": 3000000
+    }
+  ],
+  "source_section": "3.1 Board Composition",
+  "source_text": "For investments over $3M, we require 2 board seats or 1 seat plus 1 observer with full information rights.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

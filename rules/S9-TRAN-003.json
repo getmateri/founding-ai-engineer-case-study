@@ -1,0 +1,12 @@
+{
+  "rule_id": "S9-TRAN-003",
+  "name": "Maintain Version History Table",
+  "description": "The policy document includes a version history table with columns for version number, date, author, and changes. While the document does not explicitly mandate updating this table on each revision, it is recommended to maintain this table accurately to reflect document changes.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "9. Document Version History",
+  "source_text": "| Version | Date | Author | Changes |",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

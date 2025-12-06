@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-004",
+  "name": "Board representative voting rights",
+  "description": "The investor's board representative must have full voting rights on the board.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.1 Board Composition",
+  "source_text": "Our board representative must have: Full voting rights",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

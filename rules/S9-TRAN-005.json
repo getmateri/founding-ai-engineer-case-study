@@ -1,0 +1,18 @@
+{
+  "rule_id": "S9-TRAN-005",
+  "name": "Track Substantive Policy Changes in Version History",
+  "description": "Substantive policy changes such as updates to valuation ranges, option pool percentages, or legal fee caps must be recorded in the version history with clear descriptions of the changes made.",
+  "category": "transaction",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "version_history_changes_description",
+      "operator": "matches",
+      "value": "(?i).*(valuation ranges|option pool|legal fee caps).*"
+    }
+  ],
+  "source_section": "9. Document Version History",
+  "source_text": "| 1.1 | Jun 2024 | Legal | Updated valuation ranges |\n| 1.2 | Sep 2025 | Legal | Revised option pool to 15%, updated legal fee caps |",
+  "hitl_needed": true,
+  "hitl_reason": "Requires human review to confirm substantive change descriptions align with policy updates"
+}

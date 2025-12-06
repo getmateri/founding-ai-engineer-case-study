@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-ECON-001",
+  "name": "Valuation outside standard ranges requires IC approval",
+  "description": "Any valuation outside the standard ranges defined in Section 2.1 requires Investment Committee (IC) approval before term sheet issuance, making adherence to these ranges a hard requirement.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "valuation",
+      "operator": "not_in",
+      "value": "standard ranges defined in Section 2.1"
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Valuation outside standard ranges (Section 2.1)",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S2-ECON-001"
+}

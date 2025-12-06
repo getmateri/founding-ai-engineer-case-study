@@ -1,0 +1,12 @@
+{
+  "rule_id": "S5-TRAN-006",
+  "name": "Standard Closing Conditions",
+  "description": "Closing is conditioned on satisfactory completion of legal due diligence, no material adverse change, delivery of customary closing documents, board and shareholder approvals, and execution of founder employment agreements.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "5.3 Closing Conditions",
+  "source_text": "Standard conditions precedent: Satisfactory completion of legal due diligence; No material adverse change; Delivery of customary closing documents; Board and shareholder approvals; Founder employment agreements executed.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,28 @@
+{
+  "rule_id": "S2-ECON-017",
+  "name": "Dividends Standard Policy",
+  "description": "Non-cumulative dividends at 6% of the original purchase price, if and when declared by the Board, are standard policy.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "dividends_type",
+      "operator": "eq",
+      "value": "non-cumulative"
+    },
+    {
+      "field": "dividends_rate_percent",
+      "operator": "eq",
+      "value": "6"
+    },
+    {
+      "field": "dividends_declared_by_board",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "2.5 Dividends",
+  "source_text": "Standard policy: Non-cumulative dividends at 6% of the original purchase price, if and when declared by the Board.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

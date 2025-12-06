@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-020",
+  "name": "Anti-Dilution Protection Standard",
+  "description": "Standard anti-dilution protection is broad-based weighted average adjustment.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "anti_dilution_protection_type",
+      "operator": "eq",
+      "value": "broad-based weighted average"
+    }
+  ],
+  "source_section": "2.6 Anti-Dilution Protection",
+  "source_text": "Standard policy: Broad-based weighted average anti-dilution.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

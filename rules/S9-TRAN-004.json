@@ -1,0 +1,23 @@
+{
+  "rule_id": "S9-TRAN-004",
+  "name": "Confidentiality Statement Inclusion",
+  "description": "The document should include a confidentiality statement specifying that it is confidential and for internal use only, and should not be distributed outside VC Partners.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "confidentiality_statement_present",
+      "operator": "eq",
+      "value": true
+    },
+    {
+      "field": "confidentiality_statement_text",
+      "operator": "matches",
+      "value": "(?i).*confidential.*internal use only.*do not distribute outside vc partners.*"
+    }
+  ],
+  "source_section": "9. Document Version History",
+  "source_text": "*This document is confidential and for internal use only. Do not distribute outside VC Partners.*",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,12 @@
+{
+  "rule_id": "S7-TRAN-001",
+  "name": "No-Shop Period: 45 Days Post-Term Sheet Execution",
+  "description": "The Company must agree not to solicit, encourage, or enter into discussions regarding any financing or acquisition transaction with any party other than the Investors for a period of 45 days following execution of the term sheet.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "7. Term Sheet Language Defaults - No-Shop",
+  "source_text": "\"For a period of 45 days following execution of this term sheet, the Company agrees not to solicit, encourage, or enter into discussions regarding any financing or acquisition transaction with any party other than the Investors.\"",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

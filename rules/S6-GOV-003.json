@@ -1,0 +1,18 @@
+{
+  "rule_id": "S6-GOV-003",
+  "name": "Requirement for US Holding Company or IC Approval for Non-Delaware Incorporated Companies",
+  "description": "For companies incorporated outside Delaware, it is mandatory to have either a US holding company (Delaware C-corp) established prior to closing or to obtain Investment Committee (IC) approval for an alternative corporate structure. This consolidated rule clarifies that before closing, one of these conditions must be met to ensure compliance and avoid ambiguity or duplication with related rules.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "company_incorporation_state",
+      "operator": "neq",
+      "value": "Delaware"
+    }
+  ],
+  "source_section": "6.2 International Structures",
+  "source_text": "For companies incorporated outside Delaware: Require US holding company (Delaware C-corp) prior to close, OR Obtain IC approval for alternative structure",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S6-GOV-001, S6-GOV-002, S6-GOV-006"
+}

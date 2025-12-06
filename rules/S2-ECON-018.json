@@ -1,0 +1,23 @@
+{
+  "rule_id": "S2-ECON-018",
+  "name": "Dividends Rate Non-Negotiable Under $5M",
+  "description": "For deals with investment size under $5M, the 6% dividend rate is non-negotiable.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "investment_check_size",
+      "operator": "lt",
+      "value": "5000000"
+    },
+    {
+      "field": "dividends_rate_percent",
+      "operator": "eq",
+      "value": "6"
+    }
+  ],
+  "source_section": "2.5 Dividends",
+  "source_text": "The 6% rate is non-negotiable for deals under $5M in investment size.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

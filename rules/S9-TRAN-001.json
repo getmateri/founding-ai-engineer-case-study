@@ -1,0 +1,18 @@
+{
+  "rule_id": "S9-TRAN-001",
+  "name": "Confidentiality of Document",
+  "description": "The document is confidential and must be used only for internal purposes within VC Partners. Distribution outside VC Partners is prohibited.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "document_distribution",
+      "operator": "neq",
+      "value": "outside VC Partners"
+    }
+  ],
+  "source_section": "9. Document Version History",
+  "source_text": "*This document is confidential and for internal use only. Do not distribute outside VC Partners.*",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

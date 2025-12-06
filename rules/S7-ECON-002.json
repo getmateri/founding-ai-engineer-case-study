@@ -1,0 +1,12 @@
+{
+  "rule_id": "S7-ECON-002",
+  "name": "Dividends: Non-Cumulative at 6% Per Annum",
+  "description": "Preferred shares must have non-cumulative dividends at a rate of 6% of the original purchase price per annum, payable only if declared by the Board of Directors.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "7. Term Sheet Language Defaults - Dividends",
+  "source_text": "\"Non-cumulative dividends at a rate of 6% of the original purchase price per annum, payable if and when declared by the Board of Directors.\"",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

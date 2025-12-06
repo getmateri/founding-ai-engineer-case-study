@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-008",
+  "name": "Minimum Post-Money Ownership",
+  "description": "We generally do not participate in rounds where our post-money ownership would be less than 10%.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "post_money_ownership_percentage",
+      "operator": "gte",
+      "value": "10"
+    }
+  ],
+  "source_section": "2.2 Investment Size",
+  "source_text": "We generally do not participate in rounds where we would hold less than 10% post-money.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

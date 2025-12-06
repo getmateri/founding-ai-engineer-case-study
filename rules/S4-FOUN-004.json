@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-004",
+  "name": "Acceleration - Double Trigger Negotiable",
+  "description": "Double-trigger acceleration of founder vesting may be negotiated but is not standard policy.",
+  "category": "founder",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "4.1 Founder Vesting",
+  "source_text": "Acceleration: double-trigger may be negotiated",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

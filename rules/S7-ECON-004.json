@@ -1,0 +1,12 @@
+{
+  "rule_id": "S7-ECON-004",
+  "name": "Conversion: Holder Option and Automatic Conversion Conditions",
+  "description": "Preferred shares must be convertible at the holder's option at any time. Automatic conversion occurs upon (i) an IPO with proceeds of at least $30 million and a price at least 3 times the original purchase price, or (ii) consent of a majority of Preferred holders.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "7. Term Sheet Language Defaults - Conversion",
+  "source_text": "\"At holder's option at any time. Automatic conversion upon (i) IPO with proceeds of at least $30M and price of at least 3x the original purchase price, or (ii) consent of a majority of Preferred.\"",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-015",
+  "name": "Participating Preferred Requires IC Approval",
+  "description": "Participating preferred liquidation preferences are generally prohibited unless explicitly approved by the Investment Committee (IC). Such cases require escalation and human review to ensure consistent application.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "liquidation_preference_participation",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "2.4 Liquidation Preference",
+  "source_text": "We do not seek participating preferred, but exceptions may be allowed with IC approval.",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S8-ECON-003"
+}

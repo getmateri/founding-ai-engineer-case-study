@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-ECON-003",
+  "name": "Pro-rata rights are assignable to affiliates",
+  "description": "Pro-rata rights may be assigned to affiliates of the investor.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "3.5 Pro-Rata Rights",
+  "source_text": "These rights: Are assignable to affiliates",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

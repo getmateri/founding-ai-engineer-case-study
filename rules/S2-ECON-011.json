@@ -1,0 +1,12 @@
+{
+  "rule_id": "S2-ECON-011",
+  "name": "Option Pool Size to Cover Hiring",
+  "description": "The option pool is recommended to be sized to cover 18-24 months of anticipated hiring.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "2.3 Option Pool Requirements",
+  "source_text": "Sized to cover 18-24 months of anticipated hiring",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

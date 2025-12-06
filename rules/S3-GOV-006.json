@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-006",
+  "name": "Board representative consent rights on reserved matters",
+  "description": "The investor's board representative must have consent rights on reserved matters as defined in Section 3.3.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.1 Board Composition",
+  "source_text": "Our board representative must have: Consent rights on reserved matters (see Section 3.3)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

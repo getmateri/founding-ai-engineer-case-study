@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-ECON-004",
+  "name": "Full-ratchet anti-dilution requires IC approval",
+  "description": "Full-ratchet anti-dilution provisions are generally prohibited; however, they may be allowed if approved by the Investment Committee (IC) prior to term sheet issuance.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "anti_dilution_provision",
+      "operator": "eq",
+      "value": "full-ratchet"
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Full-ratchet anti-dilution",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

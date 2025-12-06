@@ -1,0 +1,18 @@
+{
+  "rule_id": "S3-ECON-001",
+  "name": "Pro-rata rights threshold",
+  "description": "Investors holding at least 5% ownership receive pro-rata rights on future equity financings.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "investor_ownership_percentage",
+      "operator": "gte",
+      "value": 5
+    }
+  ],
+  "source_section": "3.5 Pro-Rata Rights",
+  "source_text": "All investors holding at least 5% receive pro-rata rights on future financings.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

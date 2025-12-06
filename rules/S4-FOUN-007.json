@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-007",
+  "name": "Founder Non-Compete Duration",
+  "description": "Founders must agree to a non-compete restriction lasting 12 months post-departure; in competitive sectors, this extends to 24 months.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.2 Founder Restrictions",
+  "source_text": "Non-compete: 12 months post-departure (24 months in competitive sectors)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S4-FOUN-014",
+  "name": "Bad Leaver Treatment - Vested Shares Buyback",
+  "description": "Vested shares held by a bad leaver are subject to buyback at the lower of cost or fair market value.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "leaver_type",
+      "operator": "eq",
+      "value": "bad"
+    }
+  ],
+  "source_section": "4.3 Good Leaver / Bad Leaver",
+  "source_text": "vested shares subject to buyback at lower of cost or FMV",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

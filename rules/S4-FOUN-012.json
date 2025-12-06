@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-012",
+  "name": "Good Leaver Definition",
+  "description": "A good leaver is defined as a founder who dies, becomes disabled, is terminated without cause, or resigns after 24 months with board consent.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.3 Good Leaver / Bad Leaver",
+  "source_text": "Good Leaver: Death, disability, termination without cause, resignation after 24 months with board consent",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

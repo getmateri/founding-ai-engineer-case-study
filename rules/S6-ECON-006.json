@@ -1,0 +1,23 @@
+{
+  "rule_id": "S6-ECON-006",
+  "name": "Cap bridge financing at 1.5x current round valuation",
+  "description": "When leading a bridge financing into an existing portfolio company, the valuation cap must not exceed 1.5 times the current round's valuation.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "financing_type",
+      "operator": "eq",
+      "value": "bridge"
+    },
+    {
+      "field": "portfolio_company",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.3 Bridge Financings",
+  "source_text": "Cap at 1.5x of current round's valuation",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,12 @@
+{
+  "rule_id": "S7-ECON-003",
+  "name": "Anti-Dilution Protection: Broad-Based Weighted Average",
+  "description": "Preferred shares must include broad-based weighted average anti-dilution protection.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "7. Term Sheet Language Defaults - Anti-Dilution",
+  "source_text": "\"Broad-based weighted average anti-dilution protection.\"",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

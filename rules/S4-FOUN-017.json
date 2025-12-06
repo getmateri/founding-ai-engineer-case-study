@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-017",
+  "name": "Founder Lock-up Transfer Limit",
+  "description": "Founders may not transfer more than 10% of their shares without investor consent until the earlier of 3 years post-close, a qualified financing of $10M or more, or an exit event.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.4 Lock-up Provisions",
+  "source_text": "Founders may not transfer more than 10% of their shares without investor consent until the earlier of: 3 years post-close, a qualified financing of $10M+, or an exit event",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

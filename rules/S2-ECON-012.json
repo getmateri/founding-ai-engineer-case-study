@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-012",
+  "name": "Option Pool Created Pre-Money",
+  "description": "Option pool must be created pre-money, diluting existing shareholders and not new investors.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "option_pool_created_pre_money",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "2.3 Option Pool Requirements",
+  "source_text": "Created pre-money (i.e., dilutes existing shareholders, not new investors)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

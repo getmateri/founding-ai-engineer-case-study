@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-022",
+  "name": "Drag-along approval requires majority of common shares excluding preferred-as-converted",
+  "description": "Drag-along rights require approval by a majority of common shares excluding shares held by preferred holders voting as-converted.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "3.4 Drag-Along Rights",
+  "source_text": "Standard policy: Drag-along requires approval of: (iii) Majority of common shares (excluding preferred-as-converted)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

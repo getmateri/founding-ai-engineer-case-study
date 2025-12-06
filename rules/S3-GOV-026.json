@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-026",
+  "name": "Investor board representative attendance is mandatory for quorum",
+  "description": "The attendance of the investor's board representative is a firm requirement to meet quorum at board meetings, as explicitly stated in the policy.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.1 Board Composition",
+  "source_text": "Our board representative must have: - Full voting rights - Attendance required for quorum - Consent rights on reserved matters (see Section 3.3)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

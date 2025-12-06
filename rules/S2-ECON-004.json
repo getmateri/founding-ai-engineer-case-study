@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-004",
+  "name": "Valuation Above Range Requires IC Review",
+  "description": "For valuations above the typical pre-money ranges by round, additional Investment Committee (IC) review is required.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "pre_money_valuation",
+      "operator": "gt",
+      "value": "40000000"
+    }
+  ],
+  "source_section": "2.1 Valuation Guidelines",
+  "source_text": "For valuations above these ranges, additional IC review is required.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

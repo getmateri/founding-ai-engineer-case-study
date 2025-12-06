@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-014",
+  "name": "Liquidation Preference Standard",
+  "description": "Standard liquidation preference is 1x non-participating.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "liquidation_preference_type",
+      "operator": "eq",
+      "value": "1x non-participating"
+    }
+  ],
+  "source_section": "2.4 Liquidation Preference",
+  "source_text": "Standard policy: 1x non-participating liquidation preference.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

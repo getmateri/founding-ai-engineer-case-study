@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-009",
+  "name": "Quarterly board updates with KPI dashboards",
+  "description": "All investments must include quarterly board updates that contain KPI dashboards.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.2 Information Rights",
+  "source_text": "All investments must include: Quarterly board updates with KPI dashboards",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

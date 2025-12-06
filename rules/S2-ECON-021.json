@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-021",
+  "name": "Full-Ratchet Anti-Dilution Requires IC Approval",
+  "description": "Full-ratchet anti-dilution protection is generally not accepted unless approved by the Investment Committee (IC).",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "anti_dilution_protection_type",
+      "operator": "eq",
+      "value": "full-ratchet"
+    }
+  ],
+  "source_section": "2.6 Anti-Dilution Protection",
+  "source_text": "Full-ratchet anti-dilution protection is generally not accepted unless approved by the Investment Committee (IC).",
+  "hitl_needed": true,
+  "hitl_reason": "Conflict with S8-ECON-004 requires human review for IC approval cases."
+}

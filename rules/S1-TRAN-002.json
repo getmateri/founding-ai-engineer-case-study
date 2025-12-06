@@ -1,0 +1,12 @@
+{
+  "rule_id": "S1-TRAN-002",
+  "name": "Investment Committee Approval for Deviations",
+  "description": "Any deviations from the standard terms and policies require written Investment Committee approval prior to term sheet issuance.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "1. Overview",
+  "source_text": "Deviations require written IC approval prior to term sheet issuance.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

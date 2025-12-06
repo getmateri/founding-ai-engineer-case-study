@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-GOV-001",
+  "name": "Board composition deviations require IC approval",
+  "description": "Any deviation from the board composition requirements defined in Section 3.1 requires Investment Committee (IC) approval before term sheet issuance.",
+  "category": "governance",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "board_composition",
+      "operator": "neq",
+      "value": "as defined in Section 3.1"
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Board composition deviating from Section 3.1",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

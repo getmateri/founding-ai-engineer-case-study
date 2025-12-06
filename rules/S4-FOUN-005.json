@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-005",
+  "name": "Credit for Time Served Requires IC Approval",
+  "description": "Credit for prior time served towards founder vesting is generally not given; any exceptions require Investment Committee approval.",
+  "category": "founder",
+  "severity": "escalation",
+  "conditions": null,
+  "source_section": "4.1 Founder Vesting",
+  "source_text": "Credit for time served: Generally not given; exceptions require IC approval",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

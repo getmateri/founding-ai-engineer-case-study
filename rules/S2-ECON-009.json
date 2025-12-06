@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-009",
+  "name": "Option Pool Minimum Size",
+  "description": "Option pool must be at least 15% of post-money fully-diluted capitalization.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "option_pool_percentage_post_money",
+      "operator": "gte",
+      "value": "15"
+    }
+  ],
+  "source_section": "2.3 Option Pool Requirements",
+  "source_text": "Standard policy: Option pool must be at least 15% of post-money fully-diluted capitalization.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

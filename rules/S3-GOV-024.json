@@ -1,0 +1,18 @@
+{
+  "rule_id": "S3-GOV-024",
+  "name": "Mutual agreement required for independent board member in 5-seat board",
+  "description": "For a 5-seat board composition, the independent board member seat must be filled by a mutually agreed upon individual between investors and founders.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "board_size",
+      "operator": "eq",
+      "value": 5
+    }
+  ],
+  "source_section": "3.1 Board Composition",
+  "source_text": "5 seats | 2 | 2 | 1 (mutual)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

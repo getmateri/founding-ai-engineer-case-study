@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-011",
+  "name": "Bad Leaver Definition",
+  "description": "A bad leaver is defined as a founder terminated for cause, resigning within 24 months, or breaching restrictions.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.3 Good Leaver / Bad Leaver",
+  "source_text": "Bad Leaver: Cause termination, resignation within 24 months, breach of restrictions",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

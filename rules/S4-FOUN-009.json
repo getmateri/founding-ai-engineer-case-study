@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-009",
+  "name": "Founder IP Assignment",
+  "description": "Founders must assign all prior and future intellectual property to the company.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.2 Founder Restrictions",
+  "source_text": "IP assignment: All prior and future IP assigned to company",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

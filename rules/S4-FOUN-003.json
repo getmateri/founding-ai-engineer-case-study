@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-003",
+  "name": "Acceleration - Single Trigger Generally Prohibited",
+  "description": "Single-trigger acceleration of founder vesting is generally prohibited, but may be permitted with Investment Committee (IC) approval.",
+  "category": "founder",
+  "severity": "escalation",
+  "conditions": null,
+  "source_section": "4.1 Founder Vesting",
+  "source_text": "Acceleration: Single-trigger acceleration is not permitted unless approved by the Investment Committee (IC).",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S8-FOU-001"
+}

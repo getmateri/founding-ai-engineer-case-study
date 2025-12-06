@@ -1,0 +1,23 @@
+{
+  "rule_id": "S6-ECON-007",
+  "name": "Qualified financing threshold required in bridge financings",
+  "description": "Bridge financings into existing portfolio companies must include a qualified financing threshold.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "financing_type",
+      "operator": "eq",
+      "value": "bridge"
+    },
+    {
+      "field": "portfolio_company",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.3 Bridge Financings",
+  "source_text": "Must include qualified financing threshold",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

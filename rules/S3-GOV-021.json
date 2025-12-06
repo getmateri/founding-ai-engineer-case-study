@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-021",
+  "name": "Drag-along approval requires majority of preferred shares",
+  "description": "Drag-along rights require approval by a majority of preferred shares.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "3.4 Drag-Along Rights",
+  "source_text": "Standard policy: Drag-along requires approval of: (ii) Majority of preferred shares",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-008",
+  "name": "Founder Non-Solicit Duration",
+  "description": "Founders must agree to a non-solicit restriction lasting 24 months post-departure.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.2 Founder Restrictions",
+  "source_text": "Non-solicit: 24 months post-departure",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

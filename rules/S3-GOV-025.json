@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-025",
+  "name": "Board observer rights must be included regardless of board seat taken",
+  "description": "Board observer rights must be included in all investments regardless of whether the investor takes a board seat, and such observers must have full information rights.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.1 Board Composition",
+  "source_text": "Board observer rights should be included regardless of whether we take a seat.",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S3-GOV-007"
+}

@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-ECON-002",
+  "name": "Pro-rata rights apply only to next equity financing",
+  "description": "Pro-rata rights granted apply only to the next equity financing and do not apply to debt financings.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "3.5 Pro-Rata Rights",
+  "source_text": "These rights: Apply to the next equity financing only (not debt)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

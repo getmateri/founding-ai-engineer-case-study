@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-012",
+  "name": "Investor consent required for changes to authorized shares or senior/pari passu securities",
+  "description": "Any changes to authorized shares or creation of senior or pari passu securities require investor consent.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.3 Protective Provisions (Reserved Matters)",
+  "source_text": "The following actions require investor consent: Changes to authorized shares or creation of senior/pari passu securities",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

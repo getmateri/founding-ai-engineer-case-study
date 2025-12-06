@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-ECON-002",
+  "name": "Option pool minimum size requires IC approval if below 15%",
+  "description": "If the option pool is below 15%, Investment Committee (IC) approval is required before term sheet issuance.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "option_pool_percentage",
+      "operator": "lt",
+      "value": 15
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Option pool below 15%",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

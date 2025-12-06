@@ -1,0 +1,12 @@
+{
+  "rule_id": "S7-ECON-001",
+  "name": "Participation Rights: 1x Non-Participating Preference",
+  "description": "Preferred shares must have 1x non-participating liquidation preference, receiving the greater of the original purchase price or the amount if converted to common stock upon a liquidation event.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "7. Term Sheet Language Defaults - Participation Rights",
+  "source_text": "\"1x non-participating. Upon a liquidation event, the Preferred shall receive the greater of (i) the original purchase price, or (ii) the amount such holder would receive if converted to common stock.\"",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

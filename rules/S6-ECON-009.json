@@ -1,0 +1,21 @@
+{
+  "rule_id": "S6-ECON-009",
+  "name": "Preference for shadow series conversion to maintain clean cap table",
+  "description": "Conversion of prior convertible instruments is preferred to be into a shadow series to maintain a clean cap table. This is a guiding preference rather than a mandatory requirement.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "conversion_type",
+      "operator": "in",
+      "value": [
+        "shadow series",
+        "current round"
+      ]
+    }
+  ],
+  "source_section": "6.1 Convertible Notes / SAFEs",
+  "source_text": "Note: Our preference is shadow series conversion to maintain clean cap table",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

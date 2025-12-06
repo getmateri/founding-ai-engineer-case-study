@@ -1,0 +1,26 @@
+{
+  "rule_id": "S2-ECON-019",
+  "name": "Dividends May Be Silent for Larger Deals",
+  "description": "For deals larger than $5M investment size, 'silent on dividends' language may be accepted.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "investment_check_size",
+      "operator": "gte",
+      "value": "5000000"
+    },
+    {
+      "field": "dividends_clause",
+      "operator": "in",
+      "value": [
+        "silent",
+        "none"
+      ]
+    }
+  ],
+  "source_section": "2.5 Dividends",
+  "source_text": "For larger deals, we may accept \"silent on dividends\" language.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

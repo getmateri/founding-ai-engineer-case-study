@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-010",
+  "name": "Option Pool Unallocated at Close",
+  "description": "Option pool must be unallocated at close.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "option_pool_allocated_at_close",
+      "operator": "eq",
+      "value": false
+    }
+  ],
+  "source_section": "2.3 Option Pool Requirements",
+  "source_text": "The pool should be: Unallocated at close",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

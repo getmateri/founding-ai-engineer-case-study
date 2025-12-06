@@ -1,0 +1,18 @@
+{
+  "rule_id": "S6-ECON-001",
+  "name": "Mandatory explicit conversion language for prior convertible instruments",
+  "description": "When prior convertible instruments exist, the term sheet must always include explicit conversion language.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "prior_convertible_instruments",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.1 Convertible Notes / SAFEs",
+  "source_text": "Always include explicit conversion language in the term sheet",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

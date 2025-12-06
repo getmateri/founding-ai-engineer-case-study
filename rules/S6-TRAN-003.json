@@ -1,0 +1,23 @@
+{
+  "rule_id": "S6-TRAN-003",
+  "name": "Standard Additional Legal Fees Budget for International Structures",
+  "description": "For companies incorporated outside Delaware, the standard additional legal fees budget is set at approximately $15,000. Any exceptions, complexities, or budgets exceeding this amount require Investment Committee (IC) approval and escalation as per rule S6-TRAN-002. This rule establishes the baseline budget to avoid redundancy and clarify escalation requirements.",
+  "category": "transaction",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "company_incorporation_state",
+      "operator": "neq",
+      "value": "Delaware"
+    },
+    {
+      "field": "additional_legal_fees_budget",
+      "operator": "lte",
+      "value": 15000
+    }
+  ],
+  "source_section": "6.2 International Structures",
+  "source_text": "Additional legal fees budget required (typically +$15,000); budgets exceeding this require IC approval and escalation per S6-TRAN-002.",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S6-TRAN-001, S6-TRAN-002"
+}

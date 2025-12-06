@@ -1,0 +1,18 @@
+{
+  "rule_id": "S6-ECON-002",
+  "name": "Verify cap and discount terms before modeling prior convertible instruments",
+  "description": "Before modeling prior convertible instruments, verify the cap and discount terms.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "prior_convertible_instruments",
+      "operator": "eq",
+      "value": true
+    }
+  ],
+  "source_section": "6.1 Convertible Notes / SAFEs",
+  "source_text": "Verify cap and discount terms before modeling",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

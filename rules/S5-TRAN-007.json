@@ -1,0 +1,12 @@
+{
+  "rule_id": "S5-TRAN-007",
+  "name": "Investor Counsel Drafts Initial Documents",
+  "description": "Investor counsel must draft the initial transaction documents using standard forms based on NVCA model documents. Company counsel reviews and comments.",
+  "category": "transaction",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "5.4 Documentation",
+  "source_text": "Standard policy: Investor counsel drafts initial documents. We use our standard forms based on NVCA model documents. Company counsel reviews and comments.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

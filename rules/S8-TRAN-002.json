@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-TRAN-002",
+  "name": "Legal fee cap above $40,000 requires IC approval",
+  "description": "Any legal fee cap exceeding $40,000 requires Investment Committee (IC) approval before term sheet issuance.",
+  "category": "transaction",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "legal_fee_cap_usd",
+      "operator": "gt",
+      "value": 40000
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Legal fee cap above $40,000",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

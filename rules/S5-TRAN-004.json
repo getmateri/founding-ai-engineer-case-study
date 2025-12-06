@@ -1,0 +1,23 @@
+{
+  "rule_id": "S5-TRAN-004",
+  "name": "Increased Legal Fees Cap for Complex Transactions",
+  "description": "For complex transactions involving multiple investors, international structure, or significant negotiation, the investor legal fees cap may be increased to $40,000 only with Investment Committee approval.",
+  "category": "transaction",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "transaction_complexity",
+      "operator": "eq",
+      "value": "complex"
+    },
+    {
+      "field": "investor_legal_fees_cap",
+      "operator": "eq",
+      "value": 40000
+    }
+  ],
+  "source_section": "5.2 Legal Fees",
+  "source_text": "For complex transactions (multiple investors, international structure, significant negotiation), the cap may be increased to $40,000 with IC approval.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

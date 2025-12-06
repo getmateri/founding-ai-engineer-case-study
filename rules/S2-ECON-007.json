@@ -1,0 +1,21 @@
+{
+  "rule_id": "S2-ECON-007",
+  "name": "Target Ownership Percentage",
+  "description": "Target ownership percentage on a fully-diluted basis should be between 15% and 20%.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "target_ownership_percentage",
+      "operator": "between",
+      "value": [
+        "15",
+        "20"
+      ]
+    }
+  ],
+  "source_section": "2.2 Investment Size",
+  "source_text": "Target ownership: 15-20% on a fully-diluted basis",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

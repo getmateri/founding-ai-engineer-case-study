@@ -1,0 +1,12 @@
+{
+  "rule_id": "S1-TRAN-001",
+  "name": "Follow Standard Terms and Policies",
+  "description": "All deal teams must follow VC Partners' standard terms and policies for seed and early-stage investments as outlined in this document unless the Investment Committee approves specific exceptions.",
+  "category": "transaction",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "1. Overview",
+  "source_text": "These guidelines represent our default positions and should be followed unless the Investment Committee approves specific exceptions.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

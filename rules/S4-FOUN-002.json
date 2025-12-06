@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-002",
+  "name": "Vesting Commencement Date",
+  "description": "Founder vesting must commence on the date of closing, not on the company founding date.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.1 Founder Vesting",
+  "source_text": "Vesting commencement: Date of closing, not company founding",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

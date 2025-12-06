@@ -1,0 +1,28 @@
+{
+  "rule_id": "S6-TRAN-002",
+  "name": "Additional legal fees budget and escalation requirements for international structures",
+  "description": "For companies incorporated outside Delaware, the standard additional legal fees budget is $15,000 to cover international structuring costs. Any budget exceeding this amount or any exceptions to this standard require Investment Committee (IC) approval. If such approval is not obtained, escalation and human review are mandatory.",
+  "category": "transaction",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "company_incorporation_state",
+      "operator": "neq",
+      "value": "Delaware"
+    },
+    {
+      "field": "additional_legal_fees_budget",
+      "operator": "gt",
+      "value": 15000
+    },
+    {
+      "field": "ic_approval",
+      "operator": "neq",
+      "value": true
+    }
+  ],
+  "source_section": "6.2 International Structures",
+  "source_text": "Additional legal fees budget required (typically +$15,000); exceptions require IC approval and escalation if exceeded without approval",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S6-TRAN-003, S6-TRAN-001"
+}

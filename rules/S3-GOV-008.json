@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-008",
+  "name": "Monthly financial statements delivery",
+  "description": "All investments must include delivery of monthly financial statements within 30 days of month-end.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.2 Information Rights",
+  "source_text": "All investments must include: Monthly financial statements (within 30 days of month-end)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-TRAN-001",
+  "name": "Exclusivity period under 45 days requires IC approval",
+  "description": "Any exclusivity (no-shop) period set below 45 days requires Investment Committee (IC) approval before term sheet issuance. This includes the 30-day exception allowed for very simple deals under $1M with no significant diligence, which also requires IC approval. This rule ensures clarity that all exclusivity periods under 45 days must have IC approval, distinct from the standard 45-day exclusivity period.",
+  "category": "transaction",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "exclusivity_period_days",
+      "operator": "lt",
+      "value": 45
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Exclusivity period under 45 days",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S5-TRAN-001"
+}

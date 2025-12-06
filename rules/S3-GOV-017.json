@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-GOV-017",
+  "name": "Investor consent required for changes to board size",
+  "description": "Any changes to the board size require investor consent.",
+  "category": "governance",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "3.3 Protective Provisions (Reserved Matters)",
+  "source_text": "The following actions require investor consent: Changes to board size",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "S2-ECON-005",
+  "name": "Minimum Check Size",
+  "description": "Minimum investment check size must be at least $500,000.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "investment_check_size",
+      "operator": "gte",
+      "value": "500000"
+    }
+  ],
+  "source_section": "2.2 Investment Size",
+  "source_text": "Minimum check size: $500,000",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

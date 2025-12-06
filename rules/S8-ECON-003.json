@@ -1,0 +1,23 @@
+{
+  "rule_id": "S8-ECON-003",
+  "name": "Participating preferred or liquidation multiple above 1x requires IC approval and escalation",
+  "description": "Participating preferred stock is generally prohibited unless explicitly approved by the Investment Committee (IC). Use of participating preferred stock or liquidation preference greater than 1x requires IC approval before term sheet issuance and must be escalated for human review to ensure compliance and alignment with policy.",
+  "category": "economic",
+  "severity": "escalation",
+  "conditions": [
+    {
+      "field": "participating_preferred",
+      "operator": "eq",
+      "value": true
+    },
+    {
+      "field": "liquidation_multiple",
+      "operator": "gt",
+      "value": 1
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Participating preferred or >1x liquidation multiple",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S2-ECON-015"
+}

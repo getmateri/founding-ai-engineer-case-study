@@ -16,4 +16,6 @@ pydantic>=2.0.0      # Data validation (optional)
 rich>=13.0.0         # Pretty terminal output (optional)
 
 # Add your own dependencies below
-# ...
+langchain_core
+langchain-openai
+langgraph

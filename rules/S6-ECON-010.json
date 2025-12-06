@@ -1,0 +1,18 @@
+{
+  "rule_id": "S6-ECON-010",
+  "name": "Shadow Series Conversion as a Non-Mandatory Preference",
+  "description": "The preference for conversion of prior convertible instruments into a shadow series is a non-mandatory preference and not a strict requirement, allowing flexibility in structuring.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "conversion_type_preference",
+      "operator": "eq",
+      "value": "shadow_series"
+    }
+  ],
+  "source_section": "6.1 Convertible Notes / SAFEs",
+  "source_text": "Note: Our preference is shadow series conversion to maintain clean cap table",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

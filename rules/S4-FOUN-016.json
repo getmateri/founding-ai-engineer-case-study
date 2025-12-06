@@ -1,0 +1,18 @@
+{
+  "rule_id": "S4-FOUN-016",
+  "name": "Good Leaver Treatment - Vested Shares Retained",
+  "description": "Good leavers retain their vested shares after departure.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "leaver_type",
+      "operator": "eq",
+      "value": "good"
+    }
+  ],
+  "source_section": "4.3 Good Leaver / Bad Leaver",
+  "source_text": "vested shares retained",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

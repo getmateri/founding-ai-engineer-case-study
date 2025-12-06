@@ -1,0 +1,12 @@
+{
+  "rule_id": "S3-ECON-004",
+  "name": "Pro-rata rights terminate on conversion to common",
+  "description": "Pro-rata rights terminate when the investor converts their shares to common stock, such as in an IPO.",
+  "category": "economic",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "3.5 Pro-Rata Rights",
+  "source_text": "These rights: Terminate on conversion to common (IPO)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

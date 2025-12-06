@@ -1,0 +1,18 @@
+{
+  "rule_id": "S5-TRAN-003",
+  "name": "Investor Legal Fees Cap",
+  "description": "The company must pay investor legal fees capped at $25,000 for standard transactions.",
+  "category": "transaction",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "investor_legal_fees_cap",
+      "operator": "eq",
+      "value": 25000
+    }
+  ],
+  "source_section": "5.2 Legal Fees",
+  "source_text": "Standard policy: Company pays investor legal fees, capped at $25,000.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

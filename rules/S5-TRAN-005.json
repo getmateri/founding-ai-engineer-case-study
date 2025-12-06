@@ -1,0 +1,12 @@
+{
+  "rule_id": "S5-TRAN-005",
+  "name": "Preferred Outside Counsel",
+  "description": "Wilson Sonsini is the preferred outside counsel for investor legal matters. Founders may request alternative counsel but investor reserves the right of approval.",
+  "category": "transaction",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "5.2 Legal Fees",
+  "source_text": "We use Wilson Sonsini as our preferred outside counsel. Founders may request alternative counsel but we reserve right of approval.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

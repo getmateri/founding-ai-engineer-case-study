@@ -1,0 +1,18 @@
+{
+  "rule_id": "S8-FOU-001",
+  "name": "Single-trigger founder acceleration requires IC approval",
+  "description": "Single-trigger founder acceleration is generally prohibited; however, its inclusion may be allowed only with prior Investment Committee (IC) approval before term sheet issuance.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "founder_acceleration",
+      "operator": "eq",
+      "value": "single-trigger"
+    }
+  ],
+  "source_section": "8. Escalation & Exceptions",
+  "source_text": "Single-trigger founder acceleration",
+  "hitl_needed": true,
+  "hitl_reason": "Unresolved conflict with rules: S4-FOUN-003"
+}

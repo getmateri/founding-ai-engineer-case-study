@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-010",
+  "name": "Founder Full-Time Commitment",
+  "description": "Founders must commit full-time and may not engage in outside employment without board consent.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.2 Founder Restrictions",
+  "source_text": "Full-time commitment: No outside employment without board consent",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

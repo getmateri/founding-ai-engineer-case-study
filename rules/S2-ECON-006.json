@@ -1,0 +1,23 @@
+{
+  "rule_id": "S2-ECON-006",
+  "name": "Maximum Check Size for Seed",
+  "description": "Maximum investment check size for Seed rounds must not exceed $4,000,000.",
+  "category": "economic",
+  "severity": "hard",
+  "conditions": [
+    {
+      "field": "round",
+      "operator": "eq",
+      "value": "Seed"
+    },
+    {
+      "field": "investment_check_size",
+      "operator": "lte",
+      "value": "4000000"
+    }
+  ],
+  "source_section": "2.2 Investment Size",
+  "source_text": "Maximum check size (seed): $4,000,000",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

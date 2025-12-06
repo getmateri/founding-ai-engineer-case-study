@@ -1,0 +1,18 @@
+{
+  "rule_id": "S4-FOUN-015",
+  "name": "Good Leaver Treatment - Vesting Ceases and Vested Shares Retained",
+  "description": "For a good leaver, vesting ceases immediately upon departure, and vested shares are retained by the leaver.",
+  "category": "founder",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "leaver_type",
+      "operator": "eq",
+      "value": "good"
+    }
+  ],
+  "source_section": "4.3 Good Leaver / Bad Leaver",
+  "source_text": "Good leaver treatment: Vesting ceases; vested shares retained.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

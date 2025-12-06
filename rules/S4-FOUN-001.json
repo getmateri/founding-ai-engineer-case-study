@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-001",
+  "name": "Founder Vesting Period",
+  "description": "Founder equity must vest over a 4-year period with a 1-year cliff and monthly vesting thereafter.",
+  "category": "founder",
+  "severity": "hard",
+  "conditions": null,
+  "source_section": "4.1 Founder Vesting",
+  "source_text": "Standard policy: 4-year vesting with 1-year cliff, monthly thereafter.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

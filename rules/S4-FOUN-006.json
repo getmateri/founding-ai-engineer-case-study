@@ -1,0 +1,12 @@
+{
+  "rule_id": "S4-FOUN-006",
+  "name": "Reverse Vesting for Existing Vested Shares",
+  "description": "If founders have existing vested shares, reverse vesting on a portion of those shares may be required.",
+  "category": "founder",
+  "severity": "soft",
+  "conditions": null,
+  "source_section": "4.1 Founder Vesting",
+  "source_text": "If founders have existing vested shares, we may require reverse vesting on a portion.",
+  "hitl_needed": false,
+  "hitl_reason": null
+}

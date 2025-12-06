@@ -1,0 +1,28 @@
+{
+  "rule_id": "S3-GOV-020",
+  "name": "Drag-along approval requires board and shareholder majorities",
+  "description": "Drag-along rights require approval by a majority of the board, a majority of preferred shares, and a majority of common shares excluding preferred-as-converted.",
+  "category": "governance",
+  "severity": "soft",
+  "conditions": [
+    {
+      "field": "board_approval",
+      "operator": "gte",
+      "value": 51
+    },
+    {
+      "field": "preferred_shares_approval",
+      "operator": "gte",
+      "value": 51
+    },
+    {
+      "field": "common_shares_approval_excluding_preferred_as_converted",
+      "operator": "gte",
+      "value": 51
+    }
+  ],
+  "source_section": "3.4 Drag-Along Rights",
+  "source_text": "Standard policy: Drag-along requires approval of: (i) Board majority, (ii) Majority of preferred shares, and (iii) Majority of common shares (excluding preferred-as-converted)",
+  "hitl_needed": false,
+  "hitl_reason": null
+}
