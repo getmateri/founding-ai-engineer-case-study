@@ -1,13 +1,22 @@
-.PHONY: run setup clean test
+.PHONY: run setup clean debug check
 
-# Default target
-run:
-	python src/main.py
+VENV := venv
+PYTHON := $(VENV)/bin/python
+PIP := $(VENV)/bin/pip
 
-# Set up the environment
-setup:
-	python -m venv venv
-	. venv/bin/activate && pip install -r requirements.txt
+# Create venv if it doesn't exist
+$(VENV)/bin/activate:
+	python -m venv $(VENV)
+	$(PIP) install --upgrade pip
+	$(PIP) install -r requirements.txt
+
+# Run the main script (auto-creates venv and installs deps if needed)
+run: $(VENV)/bin/activate
+	$(PYTHON) src/main.py
+
+# Set up the environment explicitly
+setup: $(VENV)/bin/activate
+	@echo "Environment ready!"
 
 # Clean output artifacts
 clean:
@@ -15,8 +24,8 @@ clean:
 	mkdir -p out
 
 # Run with verbose logging
-debug:
-	DEBUG=1 python src/main.py
+debug: $(VENV)/bin/activate
+	DEBUG=1 $(PYTHON) src/main.py
 
 # Validate outputs exist
 check:
@@ -27,3 +36,7 @@ check:
 	@test -f out/term_sheet.md || (echo "Missing: term_sheet.md" && exit 1)
 	@test -f out/execution_log.json || (echo "Missing: execution_log.json" && exit 1)
 	@echo "All outputs present!"
+
+# Clean everything including venv
+cleanall: clean
+	rm -rf $(VENV)
